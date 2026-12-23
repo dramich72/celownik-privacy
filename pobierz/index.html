@@ -159,7 +159,7 @@
             ? name === 'android' ? copy('Otwórz kartę CEL-ownika bezpośrednio w Google Play.', 'Open the CL-AIM listing directly on Google Play.') : copy('Otwórz CEL-ownik w aplikacji TestFlight. Przy pierwszej instalacji potrzebny jest TestFlight.', 'Install TestFlight to join the CL-AIM beta.')
             : copy('Otwórz stronę CEL-ownika w sklepie i zainstaluj aplikację.', 'Open the store listing and install CL-AIM.');
         } else {
-          link.href = 'mailto:michal.draba@gmail.com?subject=' + encodeURIComponent('CEL-ownik — ' + (testing ? 'zaproszenie do testów ' : 'pobieranie ') + name);
+          link.href = 'mailto:michal@dramich.pl?subject=' + encodeURIComponent('CEL-ownik — ' + (testing ? 'zaproszenie do testów ' : 'pobieranie ') + name);
           link.textContent = testing ? 'Poproś o zaproszenie' : 'Skontaktuj się z nami';
           if (!(testing && name === 'ios')) description.textContent = 'Napisz do nas, aby otrzymać informacje o pobraniu aplikacji.';
         }
